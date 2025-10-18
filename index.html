@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferência de Depósito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Conferência de Depósito</h1>
+    </header>
+
+    <main>
+        <section id="cadastro-produto">
+            <h2>Cadastrar Novo Item</h2>
+            <form id="form-cadastro">
+                
+                <div class="campo-form">
+                    <label for="foto-produto">Foto do Produto:</label>
+                    <input type="file" id="foto-produto" accept="image/*" capture="environment">
+                </div>
+
+                <div class="campo-form">
+                    <label for="nome-produto">Nome do Produto:</label>
+                    <input type="text" id="nome-produto" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="quantidade-produto">Quantidade em Estoque:</label>
+                    <input type="number" id="quantidade-produto" required min="1" value="1">
+                </div>
+
+                <button type="submit">Adicionar à Lista</button>
+            </form>
+        </section>
+
+        <section id="lista-produtos">
+            <h2>Itens Conferidos</h2>
+            <div id="container-lista">
+                <div class="produto-item exemplo-item">
+                    <span class="nome">Nenhum produto cadastrado ainda.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Parceiro de Programação</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
